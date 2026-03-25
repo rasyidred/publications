@@ -8,7 +8,7 @@
 
 **Status:** Accepted
 
-**Authors:** Nwankwo, O.U., Ansori, M.R.R., Tuli, E.A., Kim, D.S., Lee, J.M.
+**Authors:** Nwankwo, O.U., **Ansori, M.R.R.**, Tuli, E.A., Kim, D.S., Lee, J.M.
 
 ### [PureRx: An NFT-Prescription Management for Efficient and Secure Healthcare System](TBD)
 
@@ -16,7 +16,7 @@
 
 **Status:** Accepted
 
-**Authors:** Haryadi, G.A., Allwinnaldo, Ansori, M.R.R., Lee, J.M., Kim, D.S.
+**Authors:** Haryadi, G.A., Allwinnaldo, **Ansori, M.R.R.**, Lee, J.M., Kim, D.S.
 
 ---
 
@@ -28,7 +28,7 @@
 
 **Details:** Vol. 49, No. 7, Pages 983-992
 
-**Authors:** Haryadi, G.A., Ansori, M.R.R., Lee, J.M., Kim, D.S.
+**Authors:** Haryadi, G.A., **Ansori, M.R.R.**, Lee, J.M., Kim, D.S.
 
 ---
 
@@ -40,7 +40,7 @@
 
 **Details:** Vol. 20, No. 3, Pages 2845-2853
 
-**Authors:** Ansori, M.R.R., Allwinnaldo, Alief, R.N., Igboanusi, I.S., Lee, J.M., Kim, D.S.
+**Authors:** **Ansori, M.R.R.**, Allwinnaldo, Alief, R.N., Igboanusi, I.S., Lee, J.M., Kim, D.S.
 
 ### [Efficient Blockchain-Based Energy Auction Platform for Secured Energy Trading on Industrial Applications](https://doi.org/10.7840/kics.2023.48.7.885)
 
@@ -48,7 +48,7 @@
 
 **Details:** Vol. 48, No. 7, Pages 885-895
 
-**Authors:** Allwinnaldo, Ansori, M.R.R., Alief, R.N., Lee, J.M., Kim, D.S.
+**Authors:** Allwinnaldo, **Ansori, M.R.R.**, Alief, R.N., Lee, J.M., Kim, D.S.
 
 ---
 
@@ -60,4 +60,4 @@
 
 **Details:** Vol. 16, Pages 2123–2132
 
-**Authors:** Igboanusi, I.S., Allwinnaldo, Alief, R.N., Ansori, M.R.R., Lee, J.M., Kim, D.S.
+**Authors:** Igboanusi, I.S., Allwinnaldo, Alief, R.N., **Ansori, M.R.R.**, Lee, J.M., Kim, D.S.
